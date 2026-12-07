@@ -1,0 +1,168 @@
+body {
+    background: #ffdca0;
+    color: #432b03;
+    font-family: "Josefin Sans", sans-serif;
+}
+
+section, header {
+    width: 80%;
+    max-width: 800px;
+    margin: auto;
+}
+
+/* Typography */
+
+h1, h2 {
+font-family: "Averia Serif Libre", serif;
+}
+
+h2 {
+    color: #5b3d07;
+}
+
+h1, blockquote {
+    color: #ca9842;
+}
+
+h1 {
+    font-size: 7.594rem;
+    line-height: 1.1;
+    color: #745012;
+    margin: 5rem 0 1rem 0;
+}
+
+h2 {
+    font-size: 2.250rem;
+    margin: 6rem 0 2rem 0;
+}
+
+header h2 {
+    font-family: "Averia Serif Libre", serif;
+    font-weight: 300;
+    color: #845504;
+    font-style: oblique;
+    margin: 1rem 0 4rem 0;
+}
+
+header p {
+    font-family: "Averia Serif Libre", serif;
+    font-size: 1.5rem;
+    font-weight: 300;
+    color: #543806;
+}
+
+p, blockquote {
+    margin-bottom: 1.5rem;
+    line-height: 1.5;
+}
+
+blockquote {
+   font-family: "Averia Serif Libre", serif;
+    line-height: 1.6;
+    font-style: italic;
+    font-size: 1.5rem;
+    hanging-punctuation: first;
+    text-indent: -0.6rem;
+    margin: 4rem 0 2rem 0;
+}
+
+hr{
+    margin: 5rem 0 2rem 0;
+}
+
+.gridimage {
+    display: grid;
+    column-gap: 10px; 
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    margin: 2rem 0;
+}
+
+/*-- navigation --*/
+
+.responsivenav {
+        background: #845504;
+        padding-bottom: 10px;
+        /* font-display: flex; */
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+}
+
+#logo {
+        font-size: 2rem;
+        color: #f7d08d;
+
+        font-weight: 600;
+        padding-left: 35px;
+}
+
+#logo p {
+    font-family: 'Averia Serif Libre', serif;
+
+}
+/*--Styling Links--*/
+
+a {
+    color: #8d5d0b;
+    text-decoration: none;
+    border-bottom: 2px dotted;
+    font-weight: 600;}
+a:hover {
+    color: rgb(255, 242, 0);
+    transition: all 0.3s ease-in-out;}
+
+nav {
+    display: flex;
+    padding: 1.5rem 0;
+    font-size: 0.8rem;
+}
+
+nav ul {
+    text-align: right;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    list-style-type: none;
+    padding-right: 70px;
+}
+nav ul li {
+    display: inline;
+    margin: 5px;
+}
+nav a {
+    border-bottom: none;
+    text-decoration: none; 
+    color: #e1b05b;
+    padding: 10px;
+}
+
+nav a:hover {
+    color:rgb(255, 119, 0);
+    transition: all 0.3s ease-in-out;
+}
+
+.light {
+    background: #ca9842;
+    padding: 3rem 0;
+} 
+
+.books ul {
+    padding-left: 0;
+    list-style-type: none;
+}
+
+.books li {
+    padding-bottom: 1rem;
+} 
+
+footer {
+   background: #845504;
+   color: #c48e30;
+   text-align: center;
+   padding: 3rem 0;
+} 
+footer a {
+    color: #f7d08d;
+}
+footer a:hover {
+    color: rgb(255, 166, 0);
+}
