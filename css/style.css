@@ -1,6 +1,6 @@
 body {
-    background: #ffdca0;
-    color: #432b03;
+    background: #F2D7AF;
+    color: #000000;
     font-family: "Josefin Sans", sans-serif;
 }
 
@@ -8,6 +8,7 @@ section, header {
     width: 80%;
     max-width: 800px;
     margin: auto;
+    text-align: center;
 }
 
 /* Typography */
@@ -17,17 +18,17 @@ font-family: "Averia Serif Libre", serif;
 }
 
 h2 {
-    color: #5b3d07;
+    color: #B45603;
 }
 
 h1, blockquote {
-    color: #ca9842;
+    color: #B45603;
 }
 
 h1 {
     font-size: 7.594rem;
     line-height: 1.1;
-    color: #745012;
+    color: #B45603;
     margin: 5rem 0 1rem 0;
 }
 
@@ -39,7 +40,7 @@ h2 {
 header h2 {
     font-family: "Averia Serif Libre", serif;
     font-weight: 300;
-    color: #845504;
+    color: #000000;
     font-style: oblique;
     margin: 1rem 0 4rem 0;
 }
@@ -48,7 +49,7 @@ header p {
     font-family: "Averia Serif Libre", serif;
     font-size: 1.5rem;
     font-weight: 300;
-    color: #543806;
+    color: #452000;
 }
 
 p, blockquote {
@@ -80,7 +81,7 @@ hr{
 /*-- navigation --*/
 
 .responsivenav {
-        background: #845504;
+        background: #E26C04;
         padding-bottom: 10px;
         /* font-display: flex; */
         display: flex;
@@ -108,7 +109,7 @@ a {
     border-bottom: 2px dotted;
     font-weight: 600;}
 a:hover {
-    color: rgb(255, 242, 0);
+    color: rgb(0, 0, 0);
     transition: all 0.3s ease-in-out;}
 
 nav {
@@ -131,12 +132,12 @@ nav ul li {
 nav a {
     border-bottom: none;
     text-decoration: none; 
-    color: #e1b05b;
+    color: #E26C04;
     padding: 10px;
 }
 
 nav a:hover {
-    color:rgb(255, 119, 0);
+    color:rgb(0, 0, 0);
     transition: all 0.3s ease-in-out;
 }
 
@@ -155,8 +156,8 @@ nav a:hover {
 } 
 
 footer {
-   background: #845504;
-   color: #c48e30;
+   background: #E26C04;
+   color: #000000;
    text-align: center;
    padding: 3rem 0;
 } 
@@ -164,5 +165,5 @@ footer a {
     color: #f7d08d;
 }
 footer a:hover {
-    color: rgb(255, 166, 0);
+    color: rgb(255, 171, 53);
 }
