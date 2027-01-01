@@ -188,5 +188,8 @@ footer a:hover {
   place-items: center;
   margin: 0;
   text-align: center;
-  color: white;
+  color: #F2D7AF;
+  width: 80%;
+  margin: 6rem 0 2rem 0;
+  text-align: center;
 }
