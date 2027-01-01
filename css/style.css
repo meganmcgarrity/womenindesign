@@ -90,7 +90,7 @@ hr{
 
 #logo {
         font-size: 2rem;
-        color: #f7d08d;
+        color: #F2D7AF;
 
         font-weight: 600;
         padding-left: 35px;
@@ -161,7 +161,7 @@ footer {
    padding: 3rem 0;
 } 
 footer a {
-    color: #f7d08d;
+    color: #F2D7AF;
 }
 footer a:hover {
     color: rgb(255, 171, 53);
@@ -186,9 +186,10 @@ footer a:hover {
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
-  width: min(80%, 1400px);
-  margin: 0;
   color: #F2D7AF;
+  width: 80%;
+  max-width: 800px;
+  margin: 0;
   text-align: left;
 }
 
