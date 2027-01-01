@@ -10,6 +10,11 @@ section, header {
     margin: auto;
 }
 
+header {
+    text-align: center;
+    padding: 5rem 0 3rem 0;
+}
+
 /* Typography */
 
 h1, h2 {
