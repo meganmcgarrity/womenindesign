@@ -166,3 +166,23 @@ footer a {
 footer a:hover {
     color: rgb(255, 171, 53);
 }
+
+.quote-image {
+  position: relative;
+}
+
+.quote-image img {
+  display: block;
+  width: 75%;
+  margin: 0 auto;
+}
+
+.quote-image blockquote {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  margin: 0;
+  text-align: center;
+  color: white;
+}
