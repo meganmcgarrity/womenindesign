@@ -85,7 +85,7 @@ hr{
 /*-- navigation --*/
 
 .responsivenav {
-        background: #F2D7AF;
+        background: #E26C04;
         padding-bottom: 10px;
         /* font-display: flex; */
         display: flex;
@@ -136,7 +136,7 @@ nav ul li {
 nav a {
     border-bottom: none;
     text-decoration: none; 
-    color: #E26C04;
+    color: #F2D7AF;
     padding: 10px;
 }
 
