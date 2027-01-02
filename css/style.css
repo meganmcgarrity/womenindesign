@@ -102,20 +102,21 @@ hr{
 }
 
 #logo p {
-    font-family: 'Averia Serif Libre', serif;
+       font-family: "Anybody", sans-serif;
 
 }
 /*--Styling Links--*/
 
 a {
     color: #8d5d0b;
+    font-family: "Anybody", sans-serif;
     text-decoration: none;
     border-bottom: 2px dotted;
     font-weight: 600;}
+
 a:hover {
     color: rgb(0, 0, 0);
     transition: all 0.3s ease-in-out;}
-
 nav {
     display: flex;
     padding: 1.5rem 0;
@@ -137,6 +138,7 @@ nav a {
     border-bottom: none;
     text-decoration: none; 
     color: #F2D7AF;
+    font-family: "Anybody", sans-serif;
     padding: 10px;
 }
 
