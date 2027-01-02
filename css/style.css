@@ -30,10 +30,12 @@ h1, blockquote {
 }
 
 h1 {
-    font-size: 7.594rem;
     line-height: 1.1;
     color: #B45603;
     margin: 5rem 0 1rem 0;
+    font-size: clamp(2rem, 4vw, 7.594rem);
+    white-space: nowrap;
+}
 }
 
 h2 {
