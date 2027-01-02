@@ -1,7 +1,7 @@
 body {
     background: #F2D7AF;
     color: #000000;
-    font-family: "Josefin Sans", sans-serif;
+    font-family: "Aleo", serif;
 }
 
 section, header {
@@ -18,7 +18,7 @@ header {
 /* Typography */
 
 h1, h2 {
-font-family: "Averia Serif Libre", serif;
+font-family: "Anybody", sans-serif;
 }
 
 h2 {
@@ -42,7 +42,7 @@ h2 {
 }
 
 header h2 {
-    font-family: "Averia Serif Libre", serif;
+   font-family: "Anybody", sans-serif;
     font-weight: 300;
     color: #000000;
     font-style: oblique;
@@ -50,7 +50,7 @@ header h2 {
 }
 
 header p {
-    font-family: "Averia Serif Libre", serif;
+font-family: "Anybody", sans-serif;
     font-size: 1.5rem;
     font-weight: 300;
     color: #452000;
@@ -62,7 +62,7 @@ p, blockquote {
 }
 
 blockquote {
-   font-family: "Averia Serif Libre", serif;
+   font-family: "Anybody", sans-serif;
     line-height: 1.6;
     font-style: italic;
     font-size: 1.5rem;
